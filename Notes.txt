@@ -1,0 +1,1 @@
+We can send variable from child to parent class using super() keyword
